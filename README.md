@@ -82,7 +82,7 @@ Small games and programming exercises created with **PyGame** to improve my prog
 
 I'm always interested in learning from other people, discovering new technologies and connecting with the tech community.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katherine-puchol-tercero-5b167a437/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/katherine-athenea-puchol-tercero-5b167a437)
 
 ---
 
